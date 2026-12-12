@@ -2,7 +2,10 @@
 
 **Подготовка PSD к передаче прямо в Photoshop**
 
-![Layer Kit — панель переименования слоёв и подготовки PSD](Presentation-Materials/Layer-Kit-Presentation.png)
+![Layer Kit — панель переименования слоёв и подготовки PSD](docs/Layer-Kit-Presentation.png)
+
+👉 **[Download Latest Version (Releases)](https://github.com)**
+
 
 Layer Kit помогает навести порядок в слоях перед передачей PSD аниматору или разработчику. Переименовывайте слои пакетно, проверяйте документ и экспортируйте нужные элементы из одной панели.
 
