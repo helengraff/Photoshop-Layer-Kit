@@ -4,7 +4,7 @@
 
 ![Layer Kit — панель переименования слоёв и подготовки PSD](docs/Layer-Kit-Presentation.png)
 
-👉 **[Download Latest Version (Releases)](https://github.com)**
+👉 **[Download Latest Version (Releases)](https://github.com/helengraff/Photoshop-Layer-Kit/releases/latest)**
 
 
 Layer Kit помогает навести порядок в слоях перед передачей PSD аниматору или разработчику. Переименовывайте слои пакетно, проверяйте документ и экспортируйте нужные элементы из одной панели.
